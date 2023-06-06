@@ -1,4 +1,4 @@
-# Čia talpinu retai naudojamą bet reikalingą info apie administravimo įpatumus:
+### # Čia talpinu retai naudojamą bet reikalingą info apie administravimo įpatumus:
 
 _Ką daryti kai AD vartotojo aplankas tampa **TEMP?**_
 
