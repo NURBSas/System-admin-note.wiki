@@ -39,7 +39,7 @@
 *  **regedit** - Registrų redagavimas.
 *  **msconfig** - Windows Startup - konfiguracijos.
 *  **control** - Valdymo skydas
-*  **ncpa.cpl ** - Tinklo ryšiai
+*  **ncpa.cpl** - Tinklo ryšiai
 *  **firewall.cpl** - Ugniaseinės nustatymai.
 *  **azman.msc** - Autorizacijos tvarkyklė
 *  **certmgr.msc** - Sertifikatų tvarkyklė
