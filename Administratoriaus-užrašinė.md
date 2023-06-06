@@ -34,7 +34,8 @@ Jai nepadės tai vėl ištrinti ir pridėti vartotoją domene.
 
 #### _AD vartotojo paskyroje uždraustų programų paleidimo leidimas_ (reikalingos administratoriaus teisės)
 
-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
 
-EnableLUA = 0
-FilterAdministratorToken = 1
+1. Paleisti: **regedit**
+2. Nueiti į: **HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System**
+* Rakto reikšmė turi būti --> **EnableLUA** = **0**
+* Rakto reikšmė turi būti --> **FilterAdministratorToken** = **1**
