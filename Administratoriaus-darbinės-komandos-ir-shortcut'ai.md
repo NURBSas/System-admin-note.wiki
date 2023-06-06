@@ -1,6 +1,6 @@
 ### _Windows komandų kurias reiktų žinoti kiekvienam sysadminui sąrašas:_
  
- **(Win+X)** - Nustatymų meniu išsikviesti reikalingiausiams servisams.> 
+>  **(Win+X)** - Nustatymų meniu išsikviesti reikalingiausiams servisams. 
  **(Win+R)** - komanda RUN
  **(Win+L)** - komanda išsiloginti
  **(Win+Up)** - Maximilizacija ir atvirkščiai.
