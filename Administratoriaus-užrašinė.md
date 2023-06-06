@@ -5,8 +5,6 @@ _Windows 11 instaliavimas be interneto arba nenorint kurti microsoft paskiros._
 1. Instaliacijos pradžioje kai jau reikia įvesti vartotoją spaudžiam 
 * --> **Shift + F10** ir į **CMD** įvedam komandą --> **OOBE\BYPASSNRO**
 
-In Command Prompt, type the OOBE\BYPASSNRO command to bypass network 
-requirements on Windows 11 and press Enter.
 
 _Ką daryti kai AD vartotojo aplankas tampa **TEMP?**_
 
