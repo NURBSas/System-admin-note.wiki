@@ -32,7 +32,7 @@ Naudojam **CMD** arba **RUN**:
 7. Restartuotis ir prisijungti domain vartotoju.
 Jai nepadės tai vėl ištrinti ir pridėti vartotoją domene.  
 
-#### _AD vartotojo paskyroje uždraustų programų paleidimo leidimas_ (reikalingos administratoriaus teisės)
+#### _AD vartotojo paskyroje uždraustų programų paleidimo leidimas_ (reikalingos administratoriaus teisės)_
 
 1. Paleisti: **regedit**
 2. Nueiti į: **HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System**
