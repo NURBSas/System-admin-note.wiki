@@ -6,7 +6,7 @@ _Čia talpinu retai naudojamą bet reikalingą info apie Windows administravimo 
 1. Instaliacijos pradžioje kai jau reikia įvesti vartotoją spaudžiam 
 * --> **Shift + F10** ir į **CMD** įvedam komandą --> **OOBE\BYPASSNRO**
 
-#### _Windows 10 aktivavimo patikrinimas ir atnaujinimas:_
+#### _Windows 11/10 aktivavimo patikrinimas ir atnaujinimas:_
 
 Naudojam **CMD** arba **RUN**:
 1. Komanda --> **slmgr.vbs /ato** (_licenzijos statusas_)
