@@ -31,3 +31,10 @@ Naudojam **CMD** arba **RUN**:
 6. Pereiti prie disko **C:** ir ištrinti **temp** aplanką.
 7. Restartuotis ir prisijungti domain vartotoju.
 Jai nepadės tai vėl ištrinti ir pridėti vartotoją domene.  
+
+#### _AD vartotojo paskyroje uždraustų programų paleidimo leidimas_ (reikalingos administratoriaus teisės)
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
+
+EnableLUA = 0
+FilterAdministratorToken = 1
