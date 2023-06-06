@@ -52,5 +52,5 @@ Jai nepadės tai vėl ištrinti ir pridėti vartotoją domene.
 * Rakto reikšmė turi būti --> **1FD49718-1D00-4B19-AF5F-070AF6D5D54C** = **0**
 6. Nueiti į --> **HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects\{1FD49718-1D00-4B19-AF5F-070AF6D5D54C}\**
 * Rakto reikšmė turi būti --> **NoInternetExplorer** = **1**
-7. Nueiti į --> **HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects\{1FD49718-1D00-4B19-AF5F-070AF6D5D54C}\"
+7. Nueiti į --> **HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects\{1FD49718-1D00-4B19-AF5F-070AF6D5D54C}\**
 * Rakto reikšmė turi būti --> **NoInternetExplorer** = **1**
