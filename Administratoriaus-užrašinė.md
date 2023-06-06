@@ -1,11 +1,11 @@
-### Čia talpinu retai naudojamą bet reikalingą info apie administravimo įpatumus:
+_Čia talpinu retai naudojamą bet reikalingą info apie administravimo įpatumus:_
 
 #### _Windows 11 instaliavimas be interneto arba nenorint kurti microsoft paskiros._
 
 1. Instaliacijos pradžioje kai jau reikia įvesti vartotoją spaudžiam 
 * --> **Shift + F10** ir į **CMD** įvedam komandą --> **OOBE\BYPASSNRO**
 
-_MS Offiso klaida po Windows 10/11 atnaujinimo "Licenzijos klaida"_
+#### _MS Offiso klaida po Windows 10/11 atnaujinimo "Licenzijos klaida"_
 
 1. Paleisti: **regedit**
 2. Nueiti į: **HKey-Users\s-1-5-20**
@@ -13,7 +13,7 @@ _MS Offiso klaida po Windows 10/11 atnaujinimo "Licenzijos klaida"_
 4. Pridėti naują servisą: **Network Service**
 5. Suteikti **Network Service** - pilną kontrolę (**full access**).
 
-_Ką daryti kai AD vartotojo aplankas tampa **TEMP?**_
+#### _Ką daryti kai AD vartotojo aplankas tampa **TEMP?**_
 
 1. Prisijungti -> local administrator accountu.
 2. Eiti į **regedit** per run commandą.
