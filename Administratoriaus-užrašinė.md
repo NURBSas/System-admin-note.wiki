@@ -13,6 +13,12 @@ Naudojam **CMD** arba **RUN**:
 2. Komanda --> **slmgr.vbs /xpr** (_licenzijos trukmė_)
 3. Komanda --> **slmgr.vbs /rearm** (_licenzijos perkrovimas/atnaujinimas_).
 
+#### _MS Outlook 2016/13 panaikina anksčiau atidarytų failų rodymą (išrankiems vartotojams)_
+
+1. Paleisti: **regedit**
+2. Nueiti į: **HKEY_CURRENT_USER\Software\Microsoft\Office\16.0\Outlook\Options\Mail**
+* Rakto reikšmė turi būti --> **MaxAttachmentMenuItems** = **0**
+
 #### _MS Offiso klaida po Windows 10/11 atnaujinimo "Licenzijos klaida"_
 
 1. Paleisti: **regedit**
