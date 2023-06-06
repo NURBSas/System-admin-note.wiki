@@ -32,38 +32,37 @@
 
 #### _Vedant komandas per CMD ar RUN_
 
- **netplwiz** - Vartotojų paskyrų editinimas. (slaptažodžiu keitimas ir t.t.)
- **gpedit.msc** - Group policy - Grupinės politikos valdymas.
- **sysdm.cpl** - Systemos įpatybės - Keisti domeną ir localų prisijungimus.
- **ipconfig /all** - Visų tinklo prisijungimų statistika ir tinklo ploksčių parametrai.
- **regedit** - Registrų redagavimas.
- **msconfig** - Windows Startup - konfiguracijos.
- **control** - Valdymo skydas
- **ncpa.cpl **- Tinklo ryšiai
- **firewall.cpl** - Ugniaseinės nustatymai.
- **azman.msc** - Autorizacijos tvarkyklė
- **certmgr.msc** - Sertifikatų tvarkyklė
- **comexp.msc** - Bandra Windowsų komponentų tvarkyklė
- **compmgmt.msc** - Kompiuterio valdymas
- **devmgmt.msc** - Įrenginių tvarkytuvė (Device manager)
- **diskmgmt.msc** - Diskų tvarkytuvė (Disk manager)
- **eventvwr** - Įvikių peržiūra.
- **fsmgmt.msc** - Bendrinamų resursų tvarkyklė
- **perfmon.msc** - Resursų monitorius (ale Task manager)
- **rsop** _(tik cmd)_ - Konkretaus vartotojo konfiguracija
- **printmanagement** - Spausdinimo parametrų valdymas (pašalint spausdintuvus)
- **wf** _(tik cmd)_ - Firewall taisyklių nustatymai (In ir Out) 
- **wmimgmt** _(tik cmd)_ - WMI tvarkyklė
- **adsiedit** _(tik cmd)_ - Active Directory servisu tvarkyklė
- **dsa.msc** - Active Directory servisu tvarkyklė nepilna.
- **dssite.msc** - Active Directory servisu tvarkyklė
- **fsrm.msc** - Failų resursų valdymas
- **gpmc.msc** - Grupių resursų valdymas
- 
+*  **netplwiz** - Vartotojų paskyrų editinimas. (slaptažodžiu keitimas ir t.t.)
+*  **gpedit.msc** - Group policy - Grupinės politikos valdymas.
+*  **sysdm.cpl** - Systemos įpatybės - Keisti domeną ir localų prisijungimus.
+*  **ipconfig /all** - Visų tinklo prisijungimų statistika ir tinklo ploksčių parametrai.
+*  **regedit** - Registrų redagavimas.
+*  **msconfig** - Windows Startup - konfiguracijos.
+*  **control** - Valdymo skydas
+*  **ncpa.cpl **- Tinklo ryšiai
+*  **firewall.cpl** - Ugniaseinės nustatymai.
+*  **azman.msc** - Autorizacijos tvarkyklė
+*  **certmgr.msc** - Sertifikatų tvarkyklė
+*  **comexp.msc** - Bandra Windowsų komponentų tvarkyklė
+*  **compmgmt.msc** - Kompiuterio valdymas
+*  **devmgmt.msc** - Įrenginių tvarkytuvė (Device manager)
+*  **diskmgmt.msc** - Diskų tvarkytuvė (Disk manager)
+*  **eventvwr** - Įvikių peržiūra.
+*  **fsmgmt.msc** - Bendrinamų resursų tvarkyklė
+*  **perfmon.msc** - Resursų monitorius (ale Task manager)
+*  **rsop** _(tik cmd)_ - Konkretaus vartotojo konfiguracija
+*  **printmanagement** - Spausdinimo parametrų valdymas (pašalint spausdintuvus)
+*  **wf** _(tik cmd)_ - Firewall taisyklių nustatymai (In ir Out) 
+*  **wmimgmt** _(tik cmd)_ - WMI tvarkyklė
+*  **adsiedit** _(tik cmd)_ - Active Directory servisu tvarkyklė
+*  **dsa.msc** - Active Directory servisu tvarkyklė nepilna.
+*  **dssite.msc** - Active Directory servisu tvarkyklė
+*  **fsrm.msc** - Failų resursų valdymas
+*  **gpmc.msc** - Grupių resursų valdymas
 
- **systeminfo** _(tik cmd)_ - pagrindinė informacija apie kompiuterio parametrus prisijungimo laikus ir pn.
- **ping** _(tik cmd)_ (**IP arba URL**) - Tikrinti pingams į adresus.
- **tracert** _(tik cmd)_(**IP arba URL**) - Tikrinti paketini pralaidumą.
- **getmac** _(tik cmd)_ - Gauti veikiančio tinklo įrenginio fizini MAC adresą.
- **nslookup** _(tik cmd)_ - Gauti vietinio tinklo informaciją. (serveris IP ir pn.)
- **netstat** _(tik cmd)_ - Rodo tinklo statistika, prisijungimus ir pn.
+*  **systeminfo** _(tik cmd)_ - pagrindinė informacija apie kompiuterio parametrus prisijungimo laikus ir pn.
+*  **ping** _(tik cmd)_ (**IP arba URL**) - Tikrinti pingams į adresus.
+*  **tracert** _(tik cmd)_(**IP arba URL**) - Tikrinti paketini pralaidumą.
+*  **getmac** _(tik cmd)_ - Gauti veikiančio tinklo įrenginio fizini MAC adresą.
+*  **nslookup** _(tik cmd)_ - Gauti vietinio tinklo informaciją. (serveris IP ir pn.)
+*  **netstat** _(tik cmd)_ - Rodo tinklo statistika, prisijungimus ir pn.
