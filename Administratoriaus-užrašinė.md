@@ -1,6 +1,6 @@
 ### Čia talpinu retai naudojamą bet reikalingą info apie administravimo įpatumus:
 
-_Windows 11 instaliavimas be interneto arba nenorint kurti microsoft paskiros._
+#### _Windows 11 instaliavimas be interneto arba nenorint kurti microsoft paskiros._
 
 1. Instaliacijos pradžioje kai jau reikia įvesti vartotoją spaudžiam 
 * --> **Shift + F10** ir į **CMD** įvedam komandą --> **OOBE\BYPASSNRO**
