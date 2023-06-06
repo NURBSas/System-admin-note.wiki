@@ -1,4 +1,5 @@
-_Čia talpinu retai naudojamą bet reikalingą info apie administravimo įpatumus:_
+_Čia talpinu retai naudojamą bet reikalingą info apie Windows administravimo įpatumus:_
+
 
 #### _Windows 11 instaliavimas be interneto arba nenorint kurti microsoft paskiros._
 
@@ -15,7 +16,7 @@ _Čia talpinu retai naudojamą bet reikalingą info apie administravimo įpatumu
 
 #### _Ką daryti kai AD vartotojo aplankas tampa **TEMP?**_
 
-1. Prisijungti -> local administrator accountu.
+1. Prisijungti -> **local administrator** paskyra.
 2. Eiti į **regedit** per run commandą.
 3. Surasti kelią: **HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\WindowsNT\currentVersion\ProfileList**
 4. Išskleisti.
