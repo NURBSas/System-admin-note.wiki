@@ -6,6 +6,13 @@ _Čia talpinu retai naudojamą bet reikalingą info apie Windows administravimo 
 1. Instaliacijos pradžioje kai jau reikia įvesti vartotoją spaudžiam 
 * --> **Shift + F10** ir į **CMD** įvedam komandą --> **OOBE\BYPASSNRO**
 
+#### _Windows 10 aktivavimo patikrinimas ir atnaujinimas:_
+
+Naudojam **CMD** arba **RUN**:
+1. Komanda --> **slmgr.vbs /ato** (_licenzijos statusas_)
+2. Komanda --> **slmgr.vbs /xpr** (_licenzijos trukmė_)
+3. Komanda --> **slmgr.vbs /rearm** (_licenzijos perkrovimas/atnaujinimas_).
+
 #### _MS Offiso klaida po Windows 10/11 atnaujinimo "Licenzijos klaida"_
 
 1. Paleisti: **regedit**
