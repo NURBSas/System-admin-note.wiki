@@ -3,7 +3,7 @@
 *  **(Win+X)** - Nustatymų meniu išsikviesti reikalingiausiams servisams. 
 *  **(Win+R)** - komanda RUN
 *  **(Win+L)** - komanda išsiloginti
-*  **(Win+Up)** - Maximilizacija ir atvirkščiai.
+*  **(Win+Up/Dn arba Win+F11)** - Maximilizacija ir atvirkščiai.
 *  **(Win+D)** - Atidaro Atvira Darbalaukį
 *  **(Win+E)** - Atidaro Failų Managerį
 *  **(Win+Ctrl+F)** - Kompiuterio paieška tinkle
